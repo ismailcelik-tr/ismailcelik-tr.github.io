@@ -1589,5 +1589,37 @@
       "AIEngineering",
       "AgenticAI"
     ]
+  },
+  {
+    "id": 98,
+    "date": "2026-11-20",
+    "content": "Thanks to AI coding agents, we can now generate much more code. So, as our production speed increases, how will we maintain code quality?",
+    "link": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
+    "linkPreview": {
+      "title": "All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI",
+      "description": "How the Grok Bot team scales AI coding agents through architecture, lint rules, automated testing, runtime verification and formal verification with TLA+ and Lean."
+    },
+    "tags": [
+      "AIEngineering",
+      "CodingAgents",
+      "SoftwareEngineering",
+      "CodeQuality"
+    ]
+  },
+  {
+    "id": 99,
+    "date": "2026-11-22",
+    "content": "\"What comes after AGI?\" by Tim Genewein - Google DeepMind",
+    "link": "https://institute.deepmind.com/essays/what-comes-after-agi/",
+    "linkPreview": {
+      "title": "What comes after AGI? From AGI to Superintelligence",
+      "description": "The technical pathways, economic scale, and risks on the transition from AGI to ASI, and the rise of cognitive industrialization."
+    },
+    "tags": [
+      "ArtificialIntelligence",
+      "AIEngineering",
+      "MachineLearning",
+      "AGI"
+    ]
   }
 ]
