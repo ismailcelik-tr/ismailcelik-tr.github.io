@@ -6,7 +6,7 @@
 
 - Current: Senior Software Engineer at Netelsan (Dec 2025 – present). Backend and platform engineering for IP intercom, burglar alarm and smart-home products: WebRTC service infrastructure on AWS, Prometheus/Grafana observability, remote monitoring, AI-powered features, automated release pipeline to the production line.
 - Focus: the gap between AI capabilities and production engineering: LLM applications, agentic workflows and agent orchestration on backend services (Python/FastAPI, Node.js/TypeScript, Go, Java) and their platforms (Linux, AWS, GCP, Docker, Kubernetes). Looking for remote roles where backend engineering meets AI platform development.
-- Previous: Software Engineer (contract) for Al Samah Est., worked on a company-wide ERP (Java, Spring Boot, React, Flutter), 2022–2023; Software Engineer at Netelsan, 2021–2022; Mobile Application Developer at Bitcraft, 2019–2021; IT Specialist at Alfa E-Ticaret, 2018–2019; System & Network Engineer, Turkish Naval Forces, 2013–2016.
+- Previous: Software Engineer (contract) for Al Samah Est., worked on a company-wide ERP (Java, Spring Boot, React, Flutter), 2022–2023; Software Engineer at Netelsan, 2021–2022; Mobile Application Developer at Bitcraft, 2019–2021; IT Specialist at Alfa E-Ticaret, 2018–2019; System & Network Engineer, Turkish Navy, 2013–2016.
 - Education: BSc Computer Engineering, Karadeniz Technical University (2013); BSc Business Administration, Anadolu University (2025); BSc Management Information Systems, Istanbul University (ongoing).
 - Contact: ismailceliktr00@gmail.com · [LinkedIn](https://www.linkedin.com/in/ismailcelik) · [GitHub](https://github.com/ismailcelik-tr)
 
@@ -23,8 +23,6 @@
 - [SMD Vision Inspector](https://github.com/ismailcelik-tr/smd-vision-inspector): Deterministic computer-vision inspection for SMD placement lines. Python, OpenCV.
 - [The Message (Çağrı)](https://apps.apple.com/vn/app/the-message-daily-guide/id6773722876): Turkish/English Islamic guidance app with scheduled daily notifications. React Native, Expo, NestJS, Supabase. [Source](https://github.com/ismailcelik-tr/the-message)
 - [Tilavet Meal](https://github.com/ismailcelik-tr/tilavet-meal): Listens to live Quran recitation and plays the verified Turkish meal of the recited ayah; 0 wrong meals across 837 blind tests, runs on-device on iPhone. Python, Swift, speech recognition.
-- [DilKart](https://dilkart.fly.dev): Offline-first English flashcards with FSRS spaced repetition and a three-way dictionary, synced across iOS and web. TypeScript, Expo, SQLite, Supabase. [Source](https://github.com/ismailcelik-tr/dilkart)
-- [Claude Code Guide](https://github.com/ismailcelik-tr/claude-code-guide): Practical guide to using Claude Code at every stage of development, in English and Turkish.
 
 ## Skills
 
