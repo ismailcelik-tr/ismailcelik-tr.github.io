@@ -5,7 +5,7 @@
 ## Profile
 
 - Current: Senior Software Engineer at Netelsan (Dec 2025 – present). Backend and platform engineering for IP intercom, burglar alarm and smart-home products: WebRTC service infrastructure on AWS, Prometheus/Grafana observability, automated release pipeline to the production line.
-- Previous: Software Engineer (contract) for Al Samah Est., sole engineer on a company-wide ERP (Java, Spring Boot, React, Flutter), 2022–2023; Software Engineer at Netelsan, 2021–2022; Mobile Application Developer at Bitcraft, 2019–2021; IT Specialist at Alfa E-Ticaret, 2018–2019; System & Network Engineer, Turkish Naval Forces, 2013–2016.
+- Previous: Software Engineer (contract) for Al Samah Est., worked on a company-wide ERP (Java, Spring Boot, React, Flutter), 2022–2023; Software Engineer at Netelsan, 2021–2022; Mobile Application Developer at Bitcraft, 2019–2021; IT Specialist at Alfa E-Ticaret, 2018–2019; System & Network Engineer, Turkish Naval Forces, 2013–2016.
 - Education: BSc Computer Engineering, Karadeniz Technical University (2013); BSc Business Administration, Anadolu University (2025); BSc Management Information Systems, Istanbul University (ongoing).
 - Contact: ismailceliktr00@gmail.com · [LinkedIn](https://www.linkedin.com/in/ismailcelik) · [GitHub](https://github.com/ismailcelik-tr)
 
