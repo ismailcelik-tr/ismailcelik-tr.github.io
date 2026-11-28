@@ -1621,5 +1621,74 @@
       "MachineLearning",
       "AGI"
     ]
+  },
+  {
+    "id": 100,
+    "date": "2026-11-23",
+    "content": "Using AI to generate more code, develop software faster, or run dozens of agents simultaneously isn’t success in and of itself. The real challenge is solving the right problem, building the right architecture, maintaining the quality of the output, and ensuring the resulting system is sustainable.\n\nYes, the AI does the work, but the ability to reason still lies with you—at least for a while longer. ☺️",
+    "link": "https://www.youtube.com/watch?v=-NFMsM2y0Vk",
+    "linkPreview": {
+      "title": "12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory",
+      "description": "Why more code and more agents are not success on their own: solving the right problem, sound architecture, output quality and sustainable systems."
+    },
+    "tags": [
+      "SoftwareEngineering",
+      "AI",
+      "CodingAgents",
+      "AgenticAI"
+    ]
+  },
+  {
+    "id": 101,
+    "date": "2026-11-25",
+    "content": "ARTEX is a self-hosted security testing platform that performs autonomous penetration tests using AI agents. It automates reconnaissance, testing, finding verification and reporting for a target specified by a security expert. It’s not just a chatbot that answers questions; it’s an agent system that conducts security tests using real tools.\n\nImportant warning: Using this tool on systems you do not own or do not have explicit and valid authorization to test may result in serious legal consequences.",
+    "link": "https://github.com/BaaRai/ARTEX",
+    "linkPreview": {
+      "title": "ARTEX — AI Autonomous Penetration Testing",
+      "description": "Self-hosted, model-agnostic AI penetration testing system with evidence-backed findings."
+    },
+    "tags": [
+      "AI",
+      "AgenticAI",
+      "AISecurity",
+      "AutonomousAgents",
+      "CyberSecurity",
+      "RedTeam"
+    ]
+  },
+  {
+    "id": 102,
+    "date": "2026-11-27",
+    "content": "Many companies use AI as a bigger bucket: faster reports, faster analyses, faster content production. Valuable, but it only makes the current way of working more efficient without changing it fundamentally.\n\nThe issue isn’t making the bucket bigger; it’s directing the stream into the right channels.\n\nWill we use AI to make our employees carry buckets faster, or will we build a work system where carrying buckets is no longer necessary? Yes, Artificial Intelligence is here, but \"Where is all the automation?\"",
+    "link": "",
+    "linkPreview": {
+      "title": "AI Transformation: Bigger Buckets or New Channels?",
+      "description": "Why redesigning how a company works around AI matters more than accelerating existing processes."
+    },
+    "tags": [
+      "ArtificialIntelligence",
+      "AI",
+      "AgenticAI",
+      "AITransformation",
+      "EnterpriseAI",
+      "AIAgents"
+    ]
+  },
+  {
+    "id": 103,
+    "date": "2026-11-29",
+    "content": "Instead of calling a large LLM at every step, delegating tasks such as classification, routing, decision-making, and scoring to faster and more cost-effective decision models could significantly change the architecture of AI systems in production environments.\n\nIn summary: we shouldn’t reach for a larger model by default, we should use the right model for the right problem.",
+    "link": "https://www.youtube.com/watch?v=5hhlNHRVxB4",
+    "linkPreview": {
+      "title": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday",
+      "description": "How Workday uses TypeSafe AI's Jev decision models for classification, routing and scoring instead of a large LLM at every step."
+    },
+    "tags": [
+      "ArtificialIntelligence",
+      "AgenticAI",
+      "AIArchitecture",
+      "EnterpriseAI",
+      "DecisionModels"
+    ]
   }
 ]
