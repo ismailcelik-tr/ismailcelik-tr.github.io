@@ -319,7 +319,7 @@ void main(void) {
             "hero-tagline": "Pratik mimariyle geliştirilen full-stack, mobil ve AI sistemleri.",
             "hero-bio": "10+ yıldır backend servisleri, mobil uygulamalar ve bunların çalıştığı altyapıyı geliştiriyorum. Bugün LLM özelliklerini üretime taşıyorum: agent'lar, RAG ve cihaz üzerinde çalışan ML.",
             "hero-secondary-action": "İletişime Geç",
-            "hero-cv-label": "CV İndir",
+            "hero-cv-label": "CV İncele",
             "about-title": "Hakkımda",
             "about-p1": "Yapay zekâ destekli sistemler, backend servisleri ve bunları üretimde güvenilir tutan altyapıyı geliştiriyorum. Ankara'da Netelsan'da kıdemli yazılım mühendisi olarak IP diyafon, hırsız alarm ve akıllı ev ürünleri üzerinde çalışıyorum: AWS üzerinde WebRTC servis altyapısı, Prometheus ve Grafana ile gözlemlenebilirlik, uzaktan izleme, yapay zekâ destekli özellikler ve üretim hattını besleyen otomatik sürüm dağıtım hattı.",
             "about-p2": "Odak noktam, yapay zekânın yetenekleriyle üretim mühendisliği arasındaki boşluk: LLM uygulamaları, agentic iş akışları ve agent orkestrasyonu; bunları backend servisleri (Python/FastAPI, Node.js/TypeScript, Go, Java) ve altındaki platformlar (Linux, AWS, GCP, Docker, Kubernetes) üzerine inşa ediyorum. Backend mühendisliği ile yapay zekâ platform geliştirmenin kesiştiği uzaktan çalışma fırsatlarıyla ilgileniyorum.",
