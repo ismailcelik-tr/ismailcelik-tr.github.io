@@ -27,6 +27,7 @@ script.js          # i18n dicts (en/tr/fr), certifications dataset, all DOM logi
 posts.json         # Updates feed — fetched at runtime, rendered reverse-chronological
 assets/            # Images and badge/logo assets
 generated-cv/      # CV PDF (English), linked from the hero
+cv.md              # Plain-text CV copy for AI agents; no phone number
 scripts/           # prerender.py — bakes JS-rendered sections into index.html
 llms.txt           # Hand-written Markdown profile for AI agents
 robots.txt, sitemap.xml
@@ -38,7 +39,7 @@ AGENTS.md          # Detailed development guidelines (imported above)
 | Task | Command |
 |------|---------|
 | Run locally | `python -m http.server 8000 --bind 127.0.0.1` |
-| Update CV PDFs | Copy the exported PDF over `generated-cv/001-ismailcelik-en.pdf` |
+| Update CV | Copy the exported PDF over `generated-cv/001-ismailcelik-en.pdf`, then update `cv.md` to match (phone number left out) |
 | Prerender | `python3 scripts/prerender.py` (needs Chrome; set `CHROME` if not found) |
 | Tests | *(none — manual browser testing only)* |
 | Lint / format | *(none configured — match surrounding style)* |

@@ -71,6 +71,7 @@
 - `posts.json`: structured update/feed content consumed by the frontend.
 - `assets/`: local images and badge/logo assets.
 - `generated-cv/`: English CV PDF linked from the hero. It is exported outside the repo and copied in.
+- `cv.md`: plain-text copy of the CV for AI agents, linked from `llms.txt` and JSON-LD. Keep it in sync with the PDF; leave the phone number out.
 - `scripts/prerender.py`: renders the page in headless Chrome and bakes the updates and certifications markup between the `prerender` markers in `index.html`, so crawlers that skip JavaScript see it. `script.js` replaces that markup at runtime.
 - `llms.txt`, `robots.txt`, `sitemap.xml`: discovery files for search engines and AI agents. `llms.txt` is hand-written; keep it in sync with the page.
 

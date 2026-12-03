@@ -12,6 +12,7 @@
 
 ## CV
 
+- [CV (Markdown)](https://ismailcelik-tr.github.io/cv.md): full CV as plain text
 - [CV (PDF)](https://ismailcelik-tr.github.io/generated-cv/001-ismailcelik-en.pdf)
 
 ## Selected work
