@@ -12,8 +12,7 @@
 
 ## CV
 
-- [CV (English, PDF)](https://ismailcelik-tr.github.io/generated-cv/001-ismailcelik-en.pdf)
-- [CV (Turkish, PDF)](https://ismailcelik-tr.github.io/generated-cv/001-ismailcelik-tr.pdf)
+- [CV (PDF)](https://ismailcelik-tr.github.io/generated-cv/001-ismailcelik-en.pdf)
 
 ## Selected work
 
