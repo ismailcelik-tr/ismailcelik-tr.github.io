@@ -1690,5 +1690,39 @@
       "EnterpriseAI",
       "DecisionModels"
     ]
+  },
+  {
+    "id": 104,
+    "date": "2026-12-03",
+    "content": "How far behind are open-source AI models compared to proprietary models?\n\n- Kimi K3.1 Pro is at the performance level that Claude Fable 5.1 reached about 3 months ago.\n- Amazon Ergo, on the other hand, is at the level that Claude Fable 5 reached about 6 months ago.\n- While proprietary models are still way ahead, open-source models aren’t doing too badly.\n\nBy the way, just in case, it’s a good idea to have three AI models on hand that can work efficiently on your own specialized computer. In particular, be sure to have at least one uncensored model for cyberattack and defense purposes.",
+    "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "linkPreview": {
+      "title": "How Far Behind Are Open-Weight Models? — Sebastian Raschka",
+      "description": "How many days open-weight models trail the proprietary frontier, tracked from May 2024 to December 2026."
+    },
+    "tags": [
+      "ArtificialIntelligence",
+      "OpenWeightModels",
+      "LocalAI",
+      "LLM",
+      "AIEngineering"
+    ]
+  },
+  {
+    "id": 105,
+    "date": "2026-12-03",
+    "content": "What did Anthropic discover behind closed doors that led Cloudflare to move up its plan to transition its entire infrastructure to post-quantum cryptography —a goal it had previously set for 2029— to 2027?",
+    "link": "https://blog.cloudflare.com/project-quantum-leap/",
+    "linkPreview": {
+      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+      "description": "Cloudflare moves its full post-quantum deadline from 2029 to 2027, citing AI-accelerated cryptanalysis research."
+    },
+    "tags": [
+      "ArtificialIntelligence",
+      "CyberSecurity",
+      "QuantumComputing",
+      "Anthropic",
+      "AI"
+    ]
   }
 ]
