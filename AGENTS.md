@@ -81,7 +81,6 @@
 - Preserve the current stack: plain HTML, plain CSS, plain JS.
 - Prefer small, explicit DOM code over abstraction-heavy rewrites.
 - Keep behavior deterministic and compatible with static hosting.
-- Favor readability over cleverness.
 - Minimize global side effects outside the existing `DOMContentLoaded` bootstrapping pattern.
 - Preserve keyboard support, focus handling, and body scroll locking across overlays and mobile navigation.
 
