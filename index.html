@@ -202,6 +202,18 @@
 <article class="update-entry card" data-reveal-bound="true">
                         <time class="update-date" datetime="2026-12-12">Dec 2026</time>
                         <div class="update-body">
+                            <div class="update-content">How far behind are open-source AI models compared to proprietary models?</div>
+                            <img class="update-image" src="assets/posts/open-weight-models-gap-dec-12.webp" alt="Chart: the proprietary frontier on the Artificial Analysis Progress Index v1, May 2024 to December 2026; Kimi K3.1 Pro (337) trails Claude Fable 5.2 (368); its weights came 64 days after a proprietary model matched its score, Amazon Ergo's (323) 175 days after" loading="lazy" decoding="async">
+                            
+                                <div class="update-tags">
+                                    <span class="update-tag">#ArtificialIntelligence</span><span class="update-tag">#OpenWeightModels</span><span class="update-tag">#LocalAI</span><span class="update-tag">#LLM</span><span class="update-tag">#AIEngineering</span>
+                                </div>
+                            
+                            
+                        </div>
+                    </article><article class="update-entry card" data-reveal-bound="true">
+                        <time class="update-date" datetime="2026-12-12">Dec 2026</time>
+                        <div class="update-body">
                             <div class="update-content">An independent project, not made or endorsed by Anthropic. I’ve released an open-source “software factory” for Claude Code.
 
 In Claude Code, version 2.1.287 or newer, you can use this command:
@@ -284,46 +296,6 @@ There are two key points:
                                 <a href="https://sebastianraschka.com/blog/2026/openai-pretraining-loss-vs-benchmark-scores.html" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
                                     <div class="preview-title">OpenAI Pretraining Loss vs. Benchmark Scores — Sebastian Raschka</div>
                                     <div class="preview-desc">Base-model pretraining loss stays nearly flat while overall capability keeps climbing, driven largely by reasoning RL.</div>
-                                </a>
-                            
-                        </div>
-                    </article><article class="update-entry card" data-reveal-bound="true">
-                        <time class="update-date" datetime="2026-12-08">Dec 2026</time>
-                        <div class="update-body">
-                            <div class="update-content">Every day, I try to read at least 5 articles in depth about AI and also AI Engineering. I keep up with the latest developments in AI Engineering by watching at least 3 videos, each lasting about 30 minutes. I’m not even counting Hacker News, my daily RSS feeds, and so on.
-
-But even so, I can’t keep up. The AI landscape has been evolving so rapidly over the past 6 months that, at this rate, I think we’ll have AGI within 3 months. My dream job used to be Computer Engineering, but now it’s AI Engineering. It’s like falling in love all over again. 🙂‍↔️
-
-Anyway, I’m here to save you from fake and sensationalist YouTube contents. A really great article was published. I highly recommend reading it—and even applying the concepts to your own agent harnesses.
-
-When building agent harnesses, we used to add various structures to compensate for the model’s shortcomings:
-
-- We want it to verify the result after every operation.
-- We use reviewer agents that monitor every tool call.
-- We mandatorily delegate tasks to specialist sub-agents.
-- We write rules that explain to the model, step by step, how to operate.
-- We develop specialized, narrowly scoped tools.
-
-These approaches were genuinely helpful for older models. However, as models have evolved, these same mechanisms have begun to create unnecessary costs and constraints.
-
-Anthropic makes the following point here: If we continue to enforce within the harness tasks that the model can now perform on its own, we may actually be putting obstacles in the model’s way. Therefore, we should not only improve our harnesses by adding new structures but also review existing structures at regular intervals and remove those that no longer provide value.
-
-I mention this because some of the experimental results in the paper are quite striking:
-
-- Using a reviewer to check every tool call increased costs by 89%, but did not improve accuracy.
-- Mandatorily delegating information-gathering tasks to another agent increased costs by 55%.
-- Unnecessary verification instructions increased costs by 23%, but did not contribute to performance.
-- For models like Claude Opus 5 and Claude Fable 5, more than 80% of the content was removed from Claude Code’s system prompt, and no measurable performance loss was observed in coding evaluation results.</div>
-                            
-                            
-                                <div class="update-tags">
-                                    <span class="update-tag">#AI</span><span class="update-tag">#ArtificialIntelligence</span><span class="update-tag">#AIEngineering</span><span class="update-tag">#LLM</span><span class="update-tag">#ClaudeCode</span><span class="update-tag">#MultiAgentSystems</span>
-                                </div>
-                            
-                            
-                                <a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
-                                    <div class="preview-title">Unhobbling agent harnesses</div>
-                                    <div class="preview-desc">Common harness anti-patterns to avoid: per-call reviewers, forced delegation and redundant verification that add cost without accuracy.</div>
                                 </a>
                             
                         </div>
