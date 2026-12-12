@@ -1876,21 +1876,5 @@
       "AIAgents",
       "AutonomousCoding"
     ]
-  },
-  {
-    "id": 115,
-    "date": "2026-12-12",
-    "content": "How far behind are open-source AI models compared to proprietary models?",
-    "tags": [
-      "ArtificialIntelligence",
-      "OpenWeightModels",
-      "LocalAI",
-      "LLM",
-      "AIEngineering"
-    ],
-    "image": {
-      "src": "assets/posts/open-weight-models-gap-dec-12.webp",
-      "alt": "Chart: the proprietary frontier on the Artificial Analysis Progress Index v1, May 2024 to December 2026; Kimi K3.1 Pro (337) trails Claude Fable 5.2 (368); its weights came 64 days after a proprietary model matched its score, Amazon Ergo's (323) 175 days after"
-    }
   }
 ]
