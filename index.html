@@ -200,111 +200,130 @@
           <div id="updates-container" class="updates-list">
             <!-- prerender:updates -->
 <article class="update-entry card" data-reveal-bound="true">
-                        <time class="update-date" datetime="2026-12-03">Dec 2026</time>
+                        <time class="update-date" datetime="2026-12-12">Dec 2026</time>
                         <div class="update-body">
-                            <div class="update-content">What did Anthropic discover behind closed doors that led Cloudflare to move up its plan to transition its entire infrastructure to post-quantum cryptography —a goal it had previously set for 2029— to 2027?</div>
+                            <div class="update-content">An independent project, not made or endorsed by Anthropic. I’ve released an open-source “software factory” for Claude Code.
+
+In Claude Code, version 2.1.287 or newer, you can use this command:
+/plugin install factory --marketplace ismailcelik-tr/software-factory
+
+You install it in your own repository. It categorizes issues; you approve what needs to be done. It verifies the bug with actual output, writes the fix, and creates the test that proves it. Three separate reviewers (correctness, design, security) review it. If it passes all checks, it merges the changes itself; if the tests later fail, it reverts the changes and stops. There’s also a workshop you can try.
+
+I recommend that you test it before using it in a serious repo. Feedback and contributions are welcome!</div>
+                            
                             
                                 <div class="update-tags">
-                                    <span class="update-tag">#ArtificialIntelligence</span><span class="update-tag">#CyberSecurity</span><span class="update-tag">#QuantumComputing</span><span class="update-tag">#Anthropic</span><span class="update-tag">#AI</span>
+                                    <span class="update-tag">#ClaudeCode</span><span class="update-tag">#AIEngineering</span><span class="update-tag">#SoftwareFactory</span><span class="update-tag">#AIAgents</span><span class="update-tag">#AutonomousCoding</span>
                                 </div>
                             
                             
-                                <a href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
-                                    <div class="preview-title">Project Quantum Leap: Cloudflare will be fully post-quantum in 2027</div>
-                                    <div class="preview-desc">Cloudflare moves its full post-quantum deadline from 2029 to 2027, citing AI-accelerated cryptanalysis research.</div>
+                                <a href="https://github.com/ismailcelik-tr/software-factory" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
+                                    <div class="preview-title">ismailcelik-tr/software-factory</div>
+                                    <div class="preview-desc">A Claude Code plugin that runs a software factory on your repository: triage, prove, build, three reviewers, and auto-merge behind deterministic checks.</div>
                                 </a>
                             
                         </div>
                     </article><article class="update-entry card" data-reveal-bound="true">
-                        <time class="update-date" datetime="2026-12-03">Dec 2026</time>
+                        <time class="update-date" datetime="2026-12-11">Dec 2026</time>
                         <div class="update-body">
-                            <div class="update-content">How far behind are open-source AI models compared to proprietary models?
+                            <div class="update-content">GitHub's Copilot Fusion is an interesting example of multi-model orchestration in coding agents. It ranks #1 on the Artificial Analysis Coding Agent Index, while costing 67% less per task than Claude Code with Claude Opus 5.5.
 
-- Kimi K3.1 Pro is at the performance level that Claude Fable 5.1 reached about 3 months ago.
-- Amazon Ergo, on the other hand, is at the level that Claude Fable 5 reached about 6 months ago.
-- While proprietary models are still way ahead, open-source models aren’t doing too badly.
-
-By the way, just in case, it’s a good idea to have three AI models on hand that can work efficiently on your own specialized computer. In particular, be sure to have at least one uncensored model for cyberattack and defense purposes.</div>
+I wonder how they handle the cost of the context and prompt cache in the background when having different models collaborate or when switching between models? I'd like to hear this from someone who's been through it.</div>
+                            
                             
                                 <div class="update-tags">
-                                    <span class="update-tag">#ArtificialIntelligence</span><span class="update-tag">#OpenWeightModels</span><span class="update-tag">#LocalAI</span><span class="update-tag">#LLM</span><span class="update-tag">#AIEngineering</span>
+                                    <span class="update-tag">#AIAgents</span><span class="update-tag">#CodingAgents</span><span class="update-tag">#LLM</span><span class="update-tag">#ModelOrchestration</span><span class="update-tag">#GitHubCopilot</span>
                                 </div>
                             
                             
-                                <a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
-                                    <div class="preview-title">How Far Behind Are Open-Weight Models? — Sebastian Raschka</div>
-                                    <div class="preview-desc">How many days open-weight models trail the proprietary frontier, tracked from May 2024 to December 2026.</div>
+                                <a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
+                                    <div class="preview-title">Copilot Fusion: #1 among coding agents, at one-third the cost</div>
+                                    <div class="preview-desc">Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task.</div>
                                 </a>
                             
                         </div>
                     </article><article class="update-entry card" data-reveal-bound="true">
-                        <time class="update-date" datetime="2026-11-29">Nov 2026</time>
+                        <time class="update-date" datetime="2026-12-10">Dec 2026</time>
                         <div class="update-body">
-                            <div class="update-content">Instead of calling a large LLM at every step, delegating tasks such as classification, routing, decision-making, and scoring to faster and more cost-effective decision models could significantly change the architecture of AI systems in production environments.
+                            <div class="update-content">The future of AI engineering will increasingly be about orchestration: combining different models, tools, and capabilities into reliable systems rather than relying on a single LLM to do everything.
 
-In summary: we shouldn’t reach for a larger model by default, we should use the right model for the right problem.</div>
+The competitive advantage may not be the AI model itself, but how intelligently we use it.
+
+"State of AI, 2026" by OpenRouter</div>
+                            
                             
                                 <div class="update-tags">
-                                    <span class="update-tag">#ArtificialIntelligence</span><span class="update-tag">#AgenticAI</span><span class="update-tag">#AIArchitecture</span><span class="update-tag">#EnterpriseAI</span><span class="update-tag">#DecisionModels</span>
+                                    <span class="update-tag">#AI</span><span class="update-tag">#AIEngineering</span><span class="update-tag">#AIAgents</span><span class="update-tag">#LLM</span><span class="update-tag">#OpenSourceAI</span><span class="update-tag">#ModelRouting</span><span class="update-tag">#ArtificialIntelligence</span>
                                 </div>
                             
                             
-                                <a href="https://www.youtube.com/watch?v=5hhlNHRVxB4" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
-                                    <div class="preview-title">Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday</div>
-                                    <div class="preview-desc">How Workday uses TypeSafe AI's Jev decision models for classification, routing and scoring instead of a large LLM at every step.</div>
+                                <a href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
+                                    <div class="preview-title">State of AI 2026 — OpenRouter</div>
+                                    <div class="preview-desc">A study of 3.1 quadrillion tokens.</div>
                                 </a>
                             
                         </div>
                     </article><article class="update-entry card" data-reveal-bound="true">
-                        <time class="update-date" datetime="2026-11-27">Nov 2026</time>
+                        <time class="update-date" datetime="2026-12-09">Dec 2026</time>
                         <div class="update-body">
-                            <div class="update-content">Think of the softwares that companies have been using for years as a mill. Let’s think of the water carried to this mill as data.
+                            <div class="update-content">It turns out that training artificial intelligence models on massive servers with huge amounts of data alone isn’t enough for their development. Additional refinements made after the models’ initial training is complete can also significantly boost their performance. I came across this in an article, and I absolutely love articles that include graphs like these. ☺️
 
-Employees are constantly carrying water in buckets to keep this mill turning. They retrieve data from one system, transfer it to another, prepare reports, consolidate information, and fill the gaps between processes with human labor.
+The graphs below are based on a study by Sebastian Raschka, PhD, in which he compares OpenAI’s pretraining loss data with model benchmark results.
 
-Then came Artificial Intelligence.
+There are two key points:
 
-Many companies began using a bigger bucket this time. Faster reports, faster analyses, faster content production, and some automated tasks...
-
-Of course, these are valuable advancements. However, more often than not, what we’re doing is simply making our current way of working more efficient without changing it fundamentally.
-
-Yet the true potential of artificial intelligence is far greater.
-
-The issue isn’t about making the bucket bigger; it’s about directing the stream into the right channels.
-
-Creating a structure that connects the company’s data, software, business processes, and decision-making mechanisms; one that finds the information it needs, runs the right systems, coordinates processes, and keeps people at the center of decision-making when necessary...
-
-This is a different approach from simply adding AI to existing processes. It’s about redesigning the company’s way of working using the possibilities offered by AI.
-
-While some technology companies are currently implementing various aspects of this transformation, many traditional companies still view artificial intelligence as merely a tool to accelerate their existing operations.
-
-I believe the question companies should ask themselves is this:
-
-Will we use artificial intelligence to make our employees carry buckets faster, or will we build a work system where carrying buckets is no longer necessary?
-
-I believe the true transformation lies in the second approach. And not a day goes by without me asking this question: Yes, Artificial Intelligence is here, but "Where is all the automation?"</div>
+- Pretraining alone is not a sufficient indicator of progress: Although there is only a limited change in the model’s performance during the pretraining phase, much greater progress is observed in the published model’s overall benchmark performance.
+- Reasoning RL has opened up a new scaling domain in model development: Reinforcement Learning (RL) and reasoning-focused training approaches can help achieve even better performance than what the model learns during pretraining.</div>
+                            <img class="update-image" src="assets/posts/openai-pretraining-loss-vs-capability.webp" alt="Chart: OpenAI pretraining loss versus overall capability (AA Progress Index v1), 2022 to 2027" loading="lazy" decoding="async">
                             
                                 <div class="update-tags">
-                                    <span class="update-tag">#ArtificialIntelligence</span><span class="update-tag">#AI</span><span class="update-tag">#AgenticAI</span><span class="update-tag">#AITransformation</span><span class="update-tag">#EnterpriseAI</span><span class="update-tag">#AIAgents</span>
+                                    <span class="update-tag">#ArtificialIntelligence</span><span class="update-tag">#AI</span><span class="update-tag">#LLM</span><span class="update-tag">#ReinforcementLearning</span><span class="update-tag">#ReasoningModels</span><span class="update-tag">#AIResearch</span><span class="update-tag">#MachineLearning</span>
                                 </div>
                             
+                            
+                                <a href="https://sebastianraschka.com/blog/2026/openai-pretraining-loss-vs-benchmark-scores.html" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
+                                    <div class="preview-title">OpenAI Pretraining Loss vs. Benchmark Scores — Sebastian Raschka</div>
+                                    <div class="preview-desc">Base-model pretraining loss stays nearly flat while overall capability keeps climbing, driven largely by reasoning RL.</div>
+                                </a>
                             
                         </div>
                     </article><article class="update-entry card" data-reveal-bound="true">
-                        <time class="update-date" datetime="2026-11-25">Nov 2026</time>
+                        <time class="update-date" datetime="2026-12-08">Dec 2026</time>
                         <div class="update-body">
-                            <div class="update-content">ARTEX is a self-hosted security testing platform that performs autonomous penetration tests using AI agents. It automates reconnaissance, testing, finding verification and reporting for a target specified by a security expert. It’s not just a chatbot that answers questions; it’s an agent system that conducts security tests using real tools.
+                            <div class="update-content">Every day, I try to read at least 5 articles in depth about AI and also AI Engineering. I keep up with the latest developments in AI Engineering by watching at least 3 videos, each lasting about 30 minutes. I’m not even counting Hacker News, my daily RSS feeds, and so on.
 
-Important warning: Using this tool on systems you do not own or do not have explicit and valid authorization to test may result in serious legal consequences.</div>
+But even so, I can’t keep up. The AI landscape has been evolving so rapidly over the past 6 months that, at this rate, I think we’ll have AGI within 3 months. My dream job used to be Computer Engineering, but now it’s AI Engineering. It’s like falling in love all over again. 🙂‍↔️
+
+Anyway, I’m here to save you from fake and sensationalist YouTube contents. A really great article was published. I highly recommend reading it—and even applying the concepts to your own agent harnesses.
+
+When building agent harnesses, we used to add various structures to compensate for the model’s shortcomings:
+
+- We want it to verify the result after every operation.
+- We use reviewer agents that monitor every tool call.
+- We mandatorily delegate tasks to specialist sub-agents.
+- We write rules that explain to the model, step by step, how to operate.
+- We develop specialized, narrowly scoped tools.
+
+These approaches were genuinely helpful for older models. However, as models have evolved, these same mechanisms have begun to create unnecessary costs and constraints.
+
+Anthropic makes the following point here: If we continue to enforce within the harness tasks that the model can now perform on its own, we may actually be putting obstacles in the model’s way. Therefore, we should not only improve our harnesses by adding new structures but also review existing structures at regular intervals and remove those that no longer provide value.
+
+I mention this because some of the experimental results in the paper are quite striking:
+
+- Using a reviewer to check every tool call increased costs by 89%, but did not improve accuracy.
+- Mandatorily delegating information-gathering tasks to another agent increased costs by 55%.
+- Unnecessary verification instructions increased costs by 23%, but did not contribute to performance.
+- For models like Claude Opus 5 and Claude Fable 5, more than 80% of the content was removed from Claude Code’s system prompt, and no measurable performance loss was observed in coding evaluation results.</div>
+                            
                             
                                 <div class="update-tags">
-                                    <span class="update-tag">#AI</span><span class="update-tag">#AgenticAI</span><span class="update-tag">#AISecurity</span><span class="update-tag">#AutonomousAgents</span><span class="update-tag">#CyberSecurity</span><span class="update-tag">#RedTeam</span>
+                                    <span class="update-tag">#AI</span><span class="update-tag">#ArtificialIntelligence</span><span class="update-tag">#AIEngineering</span><span class="update-tag">#LLM</span><span class="update-tag">#ClaudeCode</span><span class="update-tag">#MultiAgentSystems</span>
                                 </div>
                             
                             
-                                <a href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
-                                    <div class="preview-title">ARTEX — AI Autonomous Penetration Testing</div>
-                                    <div class="preview-desc">Self-hosted, model-agnostic AI penetration testing system with evidence-backed findings.</div>
+                                <a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
+                                    <div class="preview-title">Unhobbling agent harnesses</div>
+                                    <div class="preview-desc">Common harness anti-patterns to avoid: per-call reviewers, forced delegation and redundant verification that add cost without accuracy.</div>
                                 </a>
                             
                         </div>

@@ -1018,6 +1018,13 @@ void main(void) {
             return text.replace(urlPattern, '<a href="$1" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">$1</a>');
         };
 
+        const renderImage = (image) => {
+            if (!image || typeof image.src !== 'string') {
+                return '';
+            }
+            return `<img class="update-image" src="${image.src}" alt="${image.alt || ''}" loading="lazy" decoding="async">`;
+        };
+
         fetch('posts.json')
             .then(res => {
                 if (!res.ok) {
@@ -1045,6 +1052,7 @@ void main(void) {
                         <time class="update-date" datetime="${post.date}">${formatPostDate(post.date)}</time>
                         <div class="update-body">
                             <div class="update-content">${linkify(post.content)}</div>
+                            ${renderImage(post.image)}
                             ${post.tags ? `
                                 <div class="update-tags">
                                     ${post.tags.map(tag => `<span class="update-tag">#${tag}</span>`).join('')}
@@ -1067,6 +1075,7 @@ void main(void) {
                         modalBody.innerHTML = `
                               <div class="modal-date">${relativeTime}</div>
                             <div class="modal-full-content">${linkify(post.content)}</div>
+                            ${renderImage(post.image)}
                             ${post.tags ? `
                                 <div class="modal-tags">
                                     ${post.tags.map(tag => `<span class="update-tag">#${tag}</span>`).join('')}
