@@ -200,130 +200,109 @@
           <div id="updates-container" class="updates-list">
             <!-- prerender:updates -->
 <article class="update-entry card" data-reveal-bound="true">
-                        <time class="update-date" datetime="2026-12-12">Dec 2026</time>
+                        <time class="update-date" datetime="2026-12-26">Dec 2026</time>
                         <div class="update-body">
-                            <div class="update-content">An independent project, not made or endorsed by Anthropic. I’ve released an open-source “software factory” for Claude Code.
+                            <div class="update-content">Open models that run on a laptop trail the frontier by about 11 months on average, according to new data from Epoch AI.
 
-In Claude Code, version 2.1.287 or newer, you can use this command:
-/plugin install factory --marketplace ismailcelik-tr/software-factory
+<a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">https://epoch.ai/data-insights/laptop-open-models-eci-gap</a>
 
-You install it in your own repository. It categorizes issues; you approve what needs to be done. It verifies the bug with actual output, writes the fix, and creates the test that proves it. Three separate reviewers (correctness, design, security) review it. If it passes all checks, it merges the changes itself; if the tests later fail, it reverts the changes and stops. There’s also a workshop you can try.
+- Routine work will go to local models, and hard work will go to closed frontier models. The valuable skill is measuring which task belongs where, then managing that decision in production on quality, latency and cost.
+- RAG will stay important. Small models are much weaker at memorizing facts, so the right information has to come from outside the model.
 
-I recommend that you test it before using it in a serious repo. Feedback and contributions are welcome!</div>
+I expect this gap to get shorter, even though Epoch's data shows the difference in scores widening so far. The main condition is hardware. Larger open models are already closer to the frontier, so affordable laptops with more memory would help directly. Memory prices are forecast to rise until mid-2027, so this may take time. In the longer term, AI-assisted chip design, such as the early results from OpenAI's Voyager program, could speed up hardware progress.</div>
                             
                             
                                 <div class="update-tags">
-                                    <span class="update-tag">#ClaudeCode</span><span class="update-tag">#AIEngineering</span><span class="update-tag">#SoftwareFactory</span><span class="update-tag">#AIAgents</span><span class="update-tag">#AutonomousCoding</span>
+                                    <span class="update-tag">#ArtificialIntelligence</span><span class="update-tag">#AI</span><span class="update-tag">#AIEngineering</span><span class="update-tag">#LLM</span><span class="update-tag">#RAG</span><span class="update-tag">#LocalAI</span><span class="update-tag">#OpenModels</span><span class="update-tag">#AIAgents</span>
                                 </div>
                             
                             
-                                <a href="https://github.com/ismailcelik-tr/software-factory" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
-                                    <div class="preview-title">ismailcelik-tr/software-factory</div>
-                                    <div class="preview-desc">A Claude Code plugin that runs a software factory on your repository: triage, prove, build, three reviewers, and auto-merge behind deterministic checks.</div>
+                                <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
+                                    <div class="preview-title">Laptop-sized open models match frontier 11 months later — Epoch AI</div>
+                                    <div class="preview-desc">Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.</div>
                                 </a>
                             
                         </div>
                     </article><article class="update-entry card" data-reveal-bound="true">
-                        <time class="update-date" datetime="2026-12-11">Dec 2026</time>
+                        <time class="update-date" datetime="2026-12-25">Dec 2026</time>
                         <div class="update-body">
-                            <div class="update-content">GitHub's Copilot Fusion is an interesting example of multi-model orchestration in coding agents. It ranks #1 on the Artificial Analysis Coding Agent Index, while costing 67% less per task than Claude Code with Claude Opus 5.5.
+                            <div class="update-content">A practical beginner's guide for developers who want to start using open-weight AI models but aren't sure where or how to begin.
 
-I wonder how they handle the cost of the context and prompt cache in the background when having different models collaborate or when switching between models? I'd like to hear this from someone who's been through it.</div>
+<a href="https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0</a></div>
                             
                             
                                 <div class="update-tags">
-                                    <span class="update-tag">#AIAgents</span><span class="update-tag">#CodingAgents</span><span class="update-tag">#LLM</span><span class="update-tag">#ModelOrchestration</span><span class="update-tag">#GitHubCopilot</span>
+                                    <span class="update-tag">#OpenSourceAI</span><span class="update-tag">#LLM</span><span class="update-tag">#GenerativeAI</span><span class="update-tag">#LocalAI</span><span class="update-tag">#AIAgents</span><span class="update-tag">#AIEngineering</span>
                                 </div>
                             
                             
-                                <a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
-                                    <div class="preview-title">Copilot Fusion: #1 among coding agents, at one-third the cost</div>
-                                    <div class="preview-desc">Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task.</div>
+                                <a href="https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
+                                    <div class="preview-title">Getting started with open models</div>
+                                    <div class="preview-desc">An opinionated, quick-and-dirty primer on open-weight models, both local and third-party hosted.</div>
                                 </a>
                             
                         </div>
                     </article><article class="update-entry card" data-reveal-bound="true">
-                        <time class="update-date" datetime="2026-12-10">Dec 2026</time>
+                        <time class="update-date" datetime="2026-12-25">Dec 2026</time>
                         <div class="update-body">
-                            <div class="update-content">The future of AI engineering will increasingly be about orchestration: combining different models, tools, and capabilities into reliable systems rather than relying on a single LLM to do everything.
+                            <div class="update-content">In the coming days, we must definitely address this issue: Rather than imposing blanket restrictions on those who develop the technology due to the misuse of artificial intelligence, the individuals and organizations that misuse the technology should be held accountable.
 
-The competitive advantage may not be the AI model itself, but how intelligently we use it.
+Also, I haven’t checked every claim in this article individually, but here’s a serious comparison: Yes, DeepSeek doesn’t produce work at the level of Fable or Opus, but it can produce work that rivals Sonnet. And Sonnet is likely more than sufficient for most of the work you do. From this perspective, it’s noted that “DeepSeek is approximately 33.7–56.5 times cheaper than Claude Sonnet with some providers.” That’s a significant difference.
 
-"State of AI, 2026" by OpenRouter</div>
+If you’d like to read the full article, it’s here:
+<a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</a></div>
                             
                             
                                 <div class="update-tags">
-                                    <span class="update-tag">#AI</span><span class="update-tag">#AIEngineering</span><span class="update-tag">#AIAgents</span><span class="update-tag">#LLM</span><span class="update-tag">#OpenSourceAI</span><span class="update-tag">#ModelRouting</span><span class="update-tag">#ArtificialIntelligence</span>
+                                    <span class="update-tag">#ArtificialIntelligence</span><span class="update-tag">#AI</span><span class="update-tag">#OpenSourceAI</span><span class="update-tag">#DeepSeek</span><span class="update-tag">#Anthropic</span><span class="update-tag">#Claude</span><span class="update-tag">#AISafety</span><span class="update-tag">#AIRegulation</span><span class="update-tag">#LLM</span>
                                 </div>
                             
                             
-                                <a href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
-                                    <div class="preview-title">State of AI 2026 — OpenRouter</div>
-                                    <div class="preview-desc">A study of 3.1 quadrillion tokens.</div>
+                                <a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
+                                    <div class="preview-title">AI open model economics cause Anthropic to capture market — mutable.cc</div>
+                                    <div class="preview-desc">DeepSeek's low open model prices may be hurting Anthropic's ability to compete.</div>
                                 </a>
                             
                         </div>
                     </article><article class="update-entry card" data-reveal-bound="true">
-                        <time class="update-date" datetime="2026-12-09">Dec 2026</time>
+                        <time class="update-date" datetime="2026-12-24">Dec 2026</time>
                         <div class="update-body">
-                            <div class="update-content">It turns out that training artificial intelligence models on massive servers with huge amounts of data alone isn’t enough for their development. Additional refinements made after the models’ initial training is complete can also significantly boost their performance. I came across this in an article, and I absolutely love articles that include graphs like these. ☺️
+                            <div class="update-content">Fermion Research is an AI research and product company focused on running AI models on smaller, faster systems with fewer hardware resources.
 
-The graphs below are based on a study by Sebastian Raschka, PhD, in which he compares OpenAI’s pretraining loss data with model benchmark results.
+Here’s an example of their work, and it’s quite impressive: they announced that they reduced a reasoning model with 26.4 billion parameters to 4.8 GB—a reduction of approximately 11 times compared to the original 16-bit weight size. This model, called Neutrino-2, retains 98.8% of the original model’s average performance across nine benchmarks after compression.
 
-There are two key points:
+<a href="https://www.fermionresearch.com/research/neutrino-2/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">https://www.fermionresearch.com/research/neutrino-2/</a>
 
-- Pretraining alone is not a sufficient indicator of progress: Although there is only a limited change in the model’s performance during the pretraining phase, much greater progress is observed in the published model’s overall benchmark performance.
-- Reasoning RL has opened up a new scaling domain in model development: Reinforcement Learning (RL) and reasoning-focused training approaches can help achieve even better performance than what the model learns during pretraining.</div>
-                            <img class="update-image" src="assets/posts/openai-pretraining-loss-vs-capability.webp" alt="Chart: OpenAI pretraining loss versus overall capability (AA Progress Index v1), 2022 to 2027" loading="lazy" decoding="async">
+In the near future, companies like this will likely attract significant investment. I predict that, thanks to these companies and open-source model developers, we’ll reach the Opus 5.6 level we’re at today using our local computers within 6–7 months.</div>
+                            
                             
                                 <div class="update-tags">
-                                    <span class="update-tag">#ArtificialIntelligence</span><span class="update-tag">#AI</span><span class="update-tag">#LLM</span><span class="update-tag">#ReinforcementLearning</span><span class="update-tag">#ReasoningModels</span><span class="update-tag">#AIResearch</span><span class="update-tag">#MachineLearning</span>
+                                    <span class="update-tag">#ArtificialIntelligence</span><span class="update-tag">#AI</span><span class="update-tag">#LocalAI</span><span class="update-tag">#LLM</span><span class="update-tag">#ModelQuantization</span><span class="update-tag">#AIInfrastructure</span><span class="update-tag">#FermionResearch</span>
                                 </div>
                             
                             
-                                <a href="https://sebastianraschka.com/blog/2026/openai-pretraining-loss-vs-benchmark-scores.html" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
-                                    <div class="preview-title">OpenAI Pretraining Loss vs. Benchmark Scores — Sebastian Raschka</div>
-                                    <div class="preview-desc">Base-model pretraining loss stays nearly flat while overall capability keeps climbing, driven largely by reasoning RL.</div>
+                                <a href="https://www.fermionresearch.com/research/neutrino-2/" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
+                                    <div class="preview-title">Neutrino-2: Frontier 26B Reasoning in 4.8 GB — Fermion Research</div>
+                                    <div class="preview-desc">A 26.4-billion-parameter looped reasoning model compressed 11× down to 4.8 GB.</div>
                                 </a>
                             
                         </div>
                     </article><article class="update-entry card" data-reveal-bound="true">
-                        <time class="update-date" datetime="2026-12-08">Dec 2026</time>
+                        <time class="update-date" datetime="2026-12-24">Dec 2026</time>
                         <div class="update-body">
-                            <div class="update-content">Every day, I try to read at least 5 articles in depth about AI and also AI Engineering. I keep up with the latest developments in AI Engineering by watching at least 3 videos, each lasting about 30 minutes. I’m not even counting Hacker News, my daily RSS feeds, and so on.
+                            <div class="update-content">Open-source artificial intelligence is an area that should be defended not only by technology developers but by everyone who doesn’t want the future of AI to be controlled by a few large companies.
 
-But even so, I can’t keep up. The AI landscape has been evolving so rapidly over the past 6 months that, at this rate, I think we’ll have AGI within 3 months. My dream job used to be Computer Engineering, but now it’s AI Engineering. It’s like falling in love all over again. 🙂‍↔️
-
-Anyway, I’m here to save you from fake and sensationalist YouTube contents. A really great article was published. I highly recommend reading it—and even applying the concepts to your own agent harnesses.
-
-When building agent harnesses, we used to add various structures to compensate for the model’s shortcomings:
-
-- We want it to verify the result after every operation.
-- We use reviewer agents that monitor every tool call.
-- We mandatorily delegate tasks to specialist sub-agents.
-- We write rules that explain to the model, step by step, how to operate.
-- We develop specialized, narrowly scoped tools.
-
-These approaches were genuinely helpful for older models. However, as models have evolved, these same mechanisms have begun to create unnecessary costs and constraints.
-
-Anthropic makes the following point here: If we continue to enforce within the harness tasks that the model can now perform on its own, we may actually be putting obstacles in the model’s way. Therefore, we should not only improve our harnesses by adding new structures but also review existing structures at regular intervals and remove those that no longer provide value.
-
-I mention this because some of the experimental results in the paper are quite striking:
-
-- Using a reviewer to check every tool call increased costs by 89%, but did not improve accuracy.
-- Mandatorily delegating information-gathering tasks to another agent increased costs by 55%.
-- Unnecessary verification instructions increased costs by 23%, but did not contribute to performance.
-- For models like Claude Opus 5 and Claude Fable 5, more than 80% of the content was removed from Claude Code’s system prompt, and no measurable performance loss was observed in coding evaluation results.</div>
+I hope this initiative succeeds: <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</a></div>
                             
                             
                                 <div class="update-tags">
-                                    <span class="update-tag">#AI</span><span class="update-tag">#ArtificialIntelligence</span><span class="update-tag">#AIEngineering</span><span class="update-tag">#LLM</span><span class="update-tag">#ClaudeCode</span><span class="update-tag">#MultiAgentSystems</span>
+                                    <span class="update-tag">#OpenSourceAI</span><span class="update-tag">#OpenSource</span><span class="update-tag">#ArtificialIntelligence</span><span class="update-tag">#AI</span><span class="update-tag">#AIForEveryone</span>
                                 </div>
                             
                             
-                                <a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
-                                    <div class="preview-title">Unhobbling agent harnesses</div>
-                                    <div class="preview-desc">Common harness anti-patterns to avoid: per-call reviewers, forced delegation and redundant verification that add cost without accuracy.</div>
+                                <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight" target="_blank" rel="noopener noreferrer" class="link-preview" onclick="event.stopPropagation()">
+                                    <div class="preview-title">Open-source AI backers are organizing for a Washington fight — Semafor</div>
+                                    <div class="preview-desc">“We’re in coalition-building mode,” one advocate said.</div>
                                 </a>
                             
                         </div>

@@ -397,7 +397,7 @@
     "id": 27,
     "date": "2026-05-02",
     "content": "Take a look at this perspective on the pessimistic 'mass unemployment' scenarios surrounding 'the impact of artificial intelligence (AI) on the workforce.' AI is viewed not as a replacement for humans, but as a tool that boosts productivity. The 11% increase in 'software developer' job postings is a good example of this. Yes, 11% increase, not decrease.",
-    "link": "https://lnkd.in/dn6ArwgT",
+    "link": "https://www.citadelsecurities.com/news-and-insights/2026-global-intelligence-crisis/",
     "linkPreview": {
       "title": "Citadel Securities: 2026 Global Intelligence Crisis",
       "description": "An analysis of why AI will drive productivity and job growth rather than mass unemployment."
@@ -1875,6 +1875,192 @@
       "SoftwareFactory",
       "AIAgents",
       "AutonomousCoding"
+    ]
+  },
+  {
+    "id": 115,
+    "date": "2026-12-21",
+    "content": "If developing software is becoming faster than planning it, then our limit may no longer be our speed of coding, but rather the scope of the problems we can imagine and solve.\n\nBoris Cherny defines this concept as “Software Singularity”.\n\nhttps://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "linkPreview": {
+      "title": "We are entering the software singularity — Boris Cherny",
+      "description": "Three eras of programming, from machine code to prompting, and the falling friction between intent and software."
+    },
+    "tags": [
+      "ArtificialIntelligence",
+      "AI",
+      "SoftwareEngineering",
+      "AIEngineering",
+      "ClaudeCode",
+      "LLM",
+      "FutureOfSoftware"
+    ]
+  },
+  {
+    "id": 116,
+    "date": "2026-12-22",
+    "content": "Opus 5.6 and Sonnet 5.6 are here.\n\nhttps://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\n\nBy the way, you should have received an email from the Anthropic team. This email contains a gift for you. You have 2x usage rights for a limited time, and one reset credit should have been added to your account.",
+    "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "linkPreview": {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "description": "More thorough, more perceptive models for the work teams do most."
+    },
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "ArtificialIntelligence",
+      "GenerativeAI",
+      "AgenticAI",
+      "AIEngineering",
+      "DeveloperTools",
+      "LLM"
+    ]
+  },
+  {
+    "id": 117,
+    "date": "2026-12-22",
+    "content": "An unfortunate statement—I hope they correct these mistakes as soon as possible.\n\nhttps://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "linkPreview": {
+      "title": "Expanding our safeguards on AI research — Anthropic",
+      "description": "Why Anthropic will block pretraining research on its next Opus model and slow how quickly Claude improves at LLM research and development."
+    },
+    "tags": [
+      "ArtificialIntelligence",
+      "AI",
+      "AIResearch",
+      "AISafety",
+      "Anthropic",
+      "MachineLearning"
+    ]
+  },
+  {
+    "id": 118,
+    "date": "2026-12-23",
+    "content": "It's beautifully put together—you should definitely check it out.\n\nhttps://radar.cloudflare.com/year-in-review/2026\n\nBtw 60% of web page requests across Cloudflare's network came from bots. The future of the web is already here.",
+    "link": "https://radar.cloudflare.com/year-in-review/2026",
+    "linkPreview": {
+      "title": "2026 Year in Review — Cloudflare Radar",
+      "description": "Interactive charts, graphs, and maps you can use to explore what changed on the Internet throughout 2026."
+    },
+    "tags": [
+      "Cloudflare",
+      "TechTrends",
+      "ArtificialIntelligence",
+      "CyberSecurity"
+    ]
+  },
+  {
+    "id": 119,
+    "date": "2026-12-23",
+    "content": "I think there's real pressure on Anthropic following its IPO. I suppose this kind of news is also the reason why Dario has been making one statement after another;\n\nhttps://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b\n\nThe decision to classify the risk level for “Model 7” as ‘uncertain’ is forcing them to delay the release of the new model. I'm really curious to know what this “Model 7” is actually like.",
+    "link": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b",
+    "linkPreview": {
+      "title": "The Wall Street Journal: OpenAI, Anthropic and AI model competition with China",
+      "description": "WSJ report. A subscription may be required."
+    },
+    "tags": [
+      "ArtificialIntelligence",
+      "AI",
+      "OpenAI",
+      "Anthropic",
+      "LLM",
+      "MachineLearning"
+    ]
+  },
+  {
+    "id": 120,
+    "date": "2026-12-24",
+    "content": "Open-source artificial intelligence is an area that should be defended not only by technology developers but by everyone who doesn’t want the future of AI to be controlled by a few large companies.\n\nI hope this initiative succeeds: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "linkPreview": {
+      "title": "Open-source AI backers are organizing for a Washington fight — Semafor",
+      "description": "“We’re in coalition-building mode,” one advocate said."
+    },
+    "tags": [
+      "OpenSourceAI",
+      "OpenSource",
+      "ArtificialIntelligence",
+      "AI",
+      "AIForEveryone"
+    ]
+  },
+  {
+    "id": 121,
+    "date": "2026-12-24",
+    "content": "Fermion Research is an AI research and product company focused on running AI models on smaller, faster systems with fewer hardware resources.\n\nHere’s an example of their work, and it’s quite impressive: they announced that they reduced a reasoning model with 26.4 billion parameters to 4.8 GB—a reduction of approximately 11 times compared to the original 16-bit weight size. This model, called Neutrino-2, retains 98.8% of the original model’s average performance across nine benchmarks after compression.\n\nhttps://www.fermionresearch.com/research/neutrino-2/\n\nIn the near future, companies like this will likely attract significant investment. I predict that, thanks to these companies and open-source model developers, we’ll reach the Opus 5.6 level we’re at today using our local computers within 6–7 months.",
+    "link": "https://www.fermionresearch.com/research/neutrino-2/",
+    "linkPreview": {
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB — Fermion Research",
+      "description": "A 26.4-billion-parameter looped reasoning model compressed 11× down to 4.8 GB."
+    },
+    "tags": [
+      "ArtificialIntelligence",
+      "AI",
+      "LocalAI",
+      "LLM",
+      "ModelQuantization",
+      "AIInfrastructure",
+      "FermionResearch"
+    ]
+  },
+  {
+    "id": 122,
+    "date": "2026-12-25",
+    "content": "In the coming days, we must definitely address this issue: Rather than imposing blanket restrictions on those who develop the technology due to the misuse of artificial intelligence, the individuals and organizations that misuse the technology should be held accountable.\n\nAlso, I haven’t checked every claim in this article individually, but here’s a serious comparison: Yes, DeepSeek doesn’t produce work at the level of Fable or Opus, but it can produce work that rivals Sonnet. And Sonnet is likely more than sufficient for most of the work you do. From this perspective, it’s noted that “DeepSeek is approximately 33.7–56.5 times cheaper than Claude Sonnet with some providers.” That’s a significant difference.\n\nIf you’d like to read the full article, it’s here:\nhttps://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "linkPreview": {
+      "title": "AI open model economics cause Anthropic to capture market — mutable.cc",
+      "description": "DeepSeek's low open model prices may be hurting Anthropic's ability to compete."
+    },
+    "tags": [
+      "ArtificialIntelligence",
+      "AI",
+      "OpenSourceAI",
+      "DeepSeek",
+      "Anthropic",
+      "Claude",
+      "AISafety",
+      "AIRegulation",
+      "LLM"
+    ]
+  },
+  {
+    "id": 123,
+    "date": "2026-12-25",
+    "content": "A practical beginner's guide for developers who want to start using open-weight AI models but aren't sure where or how to begin.\n\nhttps://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "linkPreview": {
+      "title": "Getting started with open models",
+      "description": "An opinionated, quick-and-dirty primer on open-weight models, both local and third-party hosted."
+    },
+    "tags": [
+      "OpenSourceAI",
+      "LLM",
+      "GenerativeAI",
+      "LocalAI",
+      "AIAgents",
+      "AIEngineering"
+    ]
+  },
+  {
+    "id": 124,
+    "date": "2026-12-26",
+    "content": "Open models that run on a laptop trail the frontier by about 11 months on average, according to new data from Epoch AI.\n\nhttps://epoch.ai/data-insights/laptop-open-models-eci-gap\n\n- Routine work will go to local models, and hard work will go to closed frontier models. The valuable skill is measuring which task belongs where, then managing that decision in production on quality, latency and cost.\n- RAG will stay important. Small models are much weaker at memorizing facts, so the right information has to come from outside the model.\n\nI expect this gap to get shorter, even though Epoch's data shows the difference in scores widening so far. The main condition is hardware. Larger open models are already closer to the frontier, so affordable laptops with more memory would help directly. Memory prices are forecast to rise until mid-2027, so this may take time. In the longer term, AI-assisted chip design, such as the early results from OpenAI's Voyager program, could speed up hardware progress.",
+    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "linkPreview": {
+      "title": "Laptop-sized open models match frontier 11 months later — Epoch AI",
+      "description": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index."
+    },
+    "tags": [
+      "ArtificialIntelligence",
+      "AI",
+      "AIEngineering",
+      "LLM",
+      "RAG",
+      "LocalAI",
+      "OpenModels",
+      "AIAgents"
     ]
   }
 ]
