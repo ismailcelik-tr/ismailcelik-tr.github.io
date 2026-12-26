@@ -37,7 +37,7 @@ Stack: Python, FastAPI, Node.js/TypeScript, Ollama, llama.cpp, Claude & OpenAI A
 
 ### Software Engineer (Contract) | Al Samah Est. for General Contracting
 
-Feb 2022 – Aug 2023 · Remote · Saudi Arabia
+Feb 2022 – Dec 2025 · Remote · Saudi Arabia
 
 A custom ERP platform for a Saudi general contracting company, delivered end to end and rolled out company-wide across site operations, HR and finance.
 
@@ -69,7 +69,7 @@ Delivered Android, iOS and web applications for enterprise clients, including pr
 
 ### IT Specialist | Alfa E-Ticaret Danışmanlık
 
-2018 – 2019 · Ankara, Türkiye
+2016 – 2019 · Ankara, Türkiye
 
 Hardened Windows/Linux servers, rebuilt the company network infrastructure, led the infrastructure migration to the national e-invoice system, and shipped a suite of .NET e-commerce tracking applications.
 
@@ -94,4 +94,4 @@ Operated Windows Server (Active Directory, Exchange, Hyper-V) and Linux estates 
 
 ## Languages
 
-Turkish (native) · English (professional) · French (basic)
+Turkish (native) · English (professional) · French (basic) · Arabic (basic)
