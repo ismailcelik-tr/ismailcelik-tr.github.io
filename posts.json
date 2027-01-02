@@ -2097,5 +2097,81 @@
       "CodingAgents",
       "LocalLLM"
     ]
+  },
+  {
+    "id": 127,
+    "date": "2026-12-29",
+    "content": "Google, one of the world’s largest technology companies, has announced that it experienced a data breach targeting the source code of its own AI models;\n\n- Gemini 4 Carbon\n- Gemini 4 Hydrogen\n\nWhat kind of capabilities do the perpetrators of this attack possess? Were they even working with AI that was more advanced than the models Google hasn’t yet released?\n\nhttps://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "linkPreview": {
+      "title": "Unauthorized exfiltration from a testing environment — Google",
+      "description": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know."
+    },
+    "tags": [
+      "ArtificialIntelligence",
+      "AI",
+      "CyberSecurity",
+      "AISecurity",
+      "DataSecurity"
+    ]
+  },
+  {
+    "id": 128,
+    "date": "2026-12-31",
+    "content": "I’m training a model for myself, and I’m continuing to do so.\n\nI believe that one day we’ll part ways with Google, OpenAI and Anthropic. That’s why it’s a good idea to start preparing now.\n\nBy the way, I’d argue that just as people are now developing their own software, there will soon be those who start training their own AI models. And just as millions of software programs have been released onto the market, we’ll have millions of AI models as well.\n\nAnd I should add that also; general-purpose AI is getting incredibly capable, but many industrial problems don’t need a giant model that can do everything. Specialized foundation models for manufacturing, energy, and biology could match or beat general models with a fraction of the compute, learning new tasks from little or no labeled data.",
+    "link": "",
+    "linkPreview": {
+      "title": "Training Your Own AI Model",
+      "description": "Why individuals and industries will train their own specialized models instead of relying on a few large providers."
+    },
+    "tags": [
+      "ArtificialIntelligence",
+      "AI",
+      "ModelTraining",
+      "FoundationModels",
+      "LLM"
+    ]
+  },
+  {
+    "id": 129,
+    "date": "2027-01-01",
+    "content": "In May 2026, the top public AI model on a well-known index ran only in the cloud. By December, a model that fits on a laptop had passed its score.\n\nhttps://www.linkedin.com/pulse/2027-year-local-ai-last-springs-frontier-now-fits-laptop-i%CC%87smail-%C3%A7eli%CC%87k-muinf/",
+    "link": "https://www.linkedin.com/pulse/2027-year-local-ai-last-springs-frontier-now-fits-laptop-i%CC%87smail-%C3%A7eli%CC%87k-muinf/",
+    "linkPreview": {
+      "title": "2027 Will Be the Year of Local AI: Last Spring’s Frontier Now Fits on a Laptop",
+      "description": "In May 2026, the top public model on one well-known AI index was GPT-5.5, and it ran only in the cloud."
+    },
+    "tags": [
+      "ArtificialIntelligence",
+      "AI",
+      "AIEngineering",
+      "LocalAI",
+      "LLM"
+    ],
+    "image": {
+      "src": "assets/posts/2027-year-of-local-ai.webp",
+      "alt": "Article cover: 2027, The Year of Local AI. A glowing data center beside a small wooden house with a computer on the desk"
+    }
+  },
+  {
+    "id": 130,
+    "date": "2027-01-02",
+    "content": "I’m happy when my favorite graphs look like this. A steadily decreasing training loss, a stabilizing gradient norm, and an evaluation loss that continues its downward trend.\n\nThe real test is now—let’s see how it performs on unseen data. 🙂‍↔️\n\nBy the way, thank you Google & Google DeepMind. And don't worry, Gemma is in good hands. ☺️",
+    "link": "",
+    "linkPreview": {
+      "title": "Training a Gemma Model",
+      "description": "Training loss, gradient norm, learning rate and evaluation loss over a 150-step run."
+    },
+    "tags": [
+      "ArtificialIntelligence",
+      "AI",
+      "ModelTraining",
+      "AIEngineering",
+      "LLM"
+    ],
+    "image": {
+      "src": "assets/posts/gemma-training-metrics.webp",
+      "alt": "Charts over 150 training steps: training loss, gradient norm, learning rate and evaluation loss"
+    }
   }
 ]
